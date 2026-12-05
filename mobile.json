@@ -11,10 +11,10 @@
       "apk": "jige-61-f5ba1be9352a20e7.apk"
     },
     "local.jile.mathime": {
-      "versionCode": 6,
-      "size": 21018,
-      "sha256": "331ba1b4b6823e47e82d59a20bee6edeeaa6ba416ec9b8a914515371abb8de57",
-      "apk": "math-ime-6-331ba1b4b6823e47.apk"
+      "versionCode": 7,
+      "size": 25114,
+      "sha256": "b20592f5cfa2bbf5b5a582f570d1d74fc36a71cb3c5cbc3395c6ff0313bc4018",
+      "apk": "math-ime-7-b20592f5cfa2bbf5.apk"
     }
   }
 }
