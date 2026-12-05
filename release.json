@@ -1,6 +1,20 @@
 {
-  "versionCode": 36,
-  "size": 93315421,
-  "sha256": "f520dda3c4103b46abe3efdceb4e1e4587e7ade822e56b9c5183da854f26ac7c",
-  "apk": "jile-v5-36-f520dda3c4103b46.apk"
+  "versionCode": 44,
+  "size": 94142090,
+  "sha256": "f2043e1e1b7a5d1b912b81cc5053d95d3d283738af27bae36229658a8ef2378d",
+  "apk": "jile-v5-44-f2043e1e1b7a5d1b.apk",
+  "companions": {
+    "local.jile.wenwentu": {
+      "versionCode": 61,
+      "size": 9435288,
+      "sha256": "f5ba1be9352a20e76b58f96b2c12c62ef226f924b34b97825e428f2dd2582863",
+      "apk": "jige-61-f5ba1be9352a20e7.apk"
+    },
+    "local.jile.mathime": {
+      "versionCode": 6,
+      "size": 21018,
+      "sha256": "331ba1b4b6823e47e82d59a20bee6edeeaa6ba416ec9b8a914515371abb8de57",
+      "apk": "math-ime-6-331ba1b4b6823e47.apk"
+    }
+  }
 }
