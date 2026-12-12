@@ -1,8 +1,8 @@
 {
-  "versionCode": 142,
+  "versionCode": 144,
   "size": 3327656,
-  "sha256": "3e263f8236bfd93d16beca85c303d7139afaf6dab981044c5455a401a4b8dbb8",
-  "apk": "jile-mobile-142-3e263f8236bfd93d.apk",
+  "sha256": "3d5456dbb0e5d22927a9e8041689e5b5da8a7c0490a7b2714bfb8726945a4079",
+  "apk": "jile-mobile-144-3d5456dbb0e5d229.apk",
   "companions": {
     "local.jile.wenwentu": {
       "versionCode": 61,
